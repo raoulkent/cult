@@ -1,0 +1,15 @@
+[package]
+name = "cult"
+version = "0.0.1"
+edition = "2024"
+rust-version = "1.85"
+authors = ["Raoul Kent <raoulkent@pm.me>"]
+description = "Placeholder crate: name reserved for a future project."
+readme = "README.md"
+repository = "https://github.com/raoulkent/cult"
+license = "MIT OR Apache-2.0"
+keywords = ["placeholder"]
+categories = ["development-tools"]
+include = ["src/**/*", "Cargo.toml", "README.md", "LICENSE-MIT", "LICENSE-APACHE"]
+
+[dependencies]
