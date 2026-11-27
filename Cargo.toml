@@ -7,9 +7,9 @@ authors = ["Raoul Kent <raoulkent@pm.me>"]
 description = "Placeholder crate: name reserved for a future project."
 readme = "README.md"
 repository = "https://github.com/raoulkent/cult"
-license = "MIT OR Apache-2.0"
+license = "Apache-2.0"
 keywords = ["placeholder"]
 categories = ["development-tools"]
-include = ["src/**/*", "Cargo.toml", "README.md", "LICENSE-MIT", "LICENSE-APACHE"]
+include = ["src/**/*", "Cargo.toml", "README.md", "LICENSE-APACHE"]
 
 [dependencies]
